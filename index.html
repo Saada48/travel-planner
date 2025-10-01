@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Travel Planner 🗺️</h1>
+        <form id="search-form">
+            <input type="text" id="search-input" placeholder="Enter a city..." required>
+            <button type="submit">Search</button>
+        </form>
+    </header>
+
+    <main id="app-container">
+        <div id="loader" class="hidden"></div>
+
+        <div id="destination-info" class="hidden">
+            <h2 id="destination-name"></h2>
+            <button id="save-favorite-btn">❤️ Save</button>
+            <div id="weather-info"></div>
+            <div id="weather-details"></div>
+        </div>
+
+        <div id="photo-gallery"></div>
+        
+        <div id="forecast-section" class="hidden">
+            <h2>8-Day Forecast</h2>
+            <div id="forecast-container"></div>
+        </div>
+
+        <p id="error-message" class="hidden">Could not find information for that destination. Please try another.</p>
+    </main>
+
+    <section id="places-section" class="hidden">
+        <div class="tabs">
+            <button class="tab-button active" data-category="tourism.sights">Attractions</button>
+            <button class="tab-button" data-category="accommodation.hotel">Hotels</button>
+            <button class="tab-button" data-category="catering.restaurant">Restaurants</button>
+        </div>
+        <div id="places-list"></div>
+    </section>
+
+    <section id="favorites-section">
+        <h2>My Favorites</h2>
+        <ul id="favorites-list"></ul>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
